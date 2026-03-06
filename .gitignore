@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Environment
+.env
+venv/
+aviation/
+
+# Data
+data/*.csv
+
+# Logs
+logs/
+audit_logs/
+
+# Streamlit
+.streamlit/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+
+# Large datasets
+data/*.csv
+*.zip
+
+# Logs
+logs/
+audit_logs/
+
+# Large datasets
+*.csv
+data/
+*.zip

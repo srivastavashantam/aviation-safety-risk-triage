@@ -1,0 +1,26 @@
+# Core LLM & Agent Framework
+langchain
+langgraph
+langchain-openai
+langchain-core
+langchain-community
+
+# OpenAI / LLM Providers (pluggable)
+openai
+
+# API Layer (later use)
+fastapi
+uvicorn
+
+# Data & Validation
+pandas
+pydantic
+
+# Observability
+langsmith
+
+# Utilities
+python-dotenv
+
+# UI
+streamlit
